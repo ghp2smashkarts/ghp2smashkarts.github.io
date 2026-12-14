@@ -311,17 +311,17 @@
 	var sentGameInstanceStartEvent = false;
 
 	// choose the data file based on whether there's support for the ASTC texture compression format
-	var dataFile = "/9ff5cfd4f9126294d93b18753b2471f0.data.br";
-	var mobileDataFile = "/812464d741b829877916e06df29447eb.data.br";
+	var dataFile = "/b3ed0ee48a2584ee1bc281fe77c23abb.data.br";
+	var mobileDataFile = "/4c55dd729e1c92f52f189513d7e542f4.data.br";
     
-    var addressableCatalogFilename = "catalog_2026.12.07.17.37.15.json";
-    var mobileAddressableCatalogFilename = "catalog_2026.12.07.17.38.22.json";
+    var addressableCatalogFilename = "catalog_2026.12.14.17.02.57.json";
+    var mobileAddressableCatalogFilename = "catalog_2026.12.14.17.04.04.json";
 	var usingMobileData = false;
 
 	//vars rather than inline so build-ab.js can swap in the A/B test variant's files
 	var loaderFile = "c4ce55f6fd990c1236bc84106eb955bf.loader.js";
-	var frameworkFile = "00954cc4592bfaf10e4d0fde7ae3e207.framework.js.br";
-	var codeFile = "d73d8c6dc74f3dfb62df86b000b3e352.wasm.br";
+	var frameworkFile = "e4ed6fea9fe775bdda6899c6a81d81c1.framework.js.br";
+	var codeFile = "27efd7dcbeef717e81889d5c63bcd7c3.wasm.br";
 
 	//safety check to ensure we dont try to use the mobileDataFile if the filename hasnt been parsed during the build phase
 	if(!mobileDataFile.includes("MOBILE_DATA_FILENAME"))
