@@ -311,17 +311,17 @@
 	var sentGameInstanceStartEvent = false;
 
 	// choose the data file based on whether there's support for the ASTC texture compression format
-	var dataFile = "/b322839144d0e70c6eead5ae27d2dc97.data.br";
-	var mobileDataFile = "/f5f81b8bcf3f49e71114e8d40f278351.data.br";
+	var dataFile = "/11ad5fc2d2c28d346d46fc28b156c40f.data.br";
+	var mobileDataFile = "/c11a69ae14bf370c42ab5e7360744419.data.br";
     
-    var addressableCatalogFilename = "catalog_2026.12.15.17.27.34.json";
-    var mobileAddressableCatalogFilename = "catalog_2026.12.15.17.29.39.json";
+    var addressableCatalogFilename = "catalog_2026.12.16.18.24.18.json";
+    var mobileAddressableCatalogFilename = "catalog_2026.12.16.18.25.30.json";
 	var usingMobileData = false;
 
 	//vars rather than inline so build-ab.js can swap in the A/B test variant's files
 	var loaderFile = "c4ce55f6fd990c1236bc84106eb955bf.loader.js";
-	var frameworkFile = "fa572f190fda6a83bcf49c277db783d5.framework.js.br";
-	var codeFile = "f1cab0a0e19c8c28607e4d3761fb4740.wasm.br";
+	var frameworkFile = "fb747b877826439a7c473496db304734.framework.js.br";
+	var codeFile = "21af88a59ed6b3cdf63da934cfa86033.wasm.br";
 
 	//safety check to ensure we dont try to use the mobileDataFile if the filename hasnt been parsed during the build phase
 	if(!mobileDataFile.includes("MOBILE_DATA_FILENAME"))
@@ -498,7 +498,7 @@ const addressablesUrl = cdnUrls[cdnName].addressables;
 		streamingAssetsUrl: "StreamingAssets",
 		companyName: "TallTeam",
 		productName: "Smash Karts",
-		productVersion: "2.17.004",
+		productVersion: "2.17.006",
 		//the data file and bundle names are content hashes, so a copy in Unity's IndexedDB cache is valid forever. Unity's default
 		//is must-revalidate, a 304 round trip per file on every load (~330 ms each on Cloudflare), immutable uses the cached copy without asking the CDN
 		cacheControl: function (url) { return (url == config.dataUrl || url.match(/\.bundle/)) ? "immutable" : "no-store"; },
